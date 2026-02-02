@@ -1,0 +1,5 @@
+Este proyecto usa bibliotecas estándar de Python No se requieren instalaciones adicionales
+
+    Python 3.6 o superior
+    Tkinter (incluido en instalaciones estándar de Python)
+    SQLite3 (incluido en Python)
